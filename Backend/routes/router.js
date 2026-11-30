@@ -6,7 +6,7 @@ import {
   editAccess,
   listAccess,
 } from '../controllers/accessController.js';
-import { generateReport } from '../controllers/reportController.js';
+import { generateReportByDate } from '../controllers/reportController.js';
 import { registerQrAccess } from '../controllers/scannerController.js';
 import { createScanner } from '../controllers/scannerManagementController.js';
 import { requireSession } from '../middleware/authMiddleware.js';
